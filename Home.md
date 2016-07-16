@@ -1,0 +1,1 @@
+Welcome to the CONSTITUTION-OF-THE-REPUBLIC-OF-KOREA wiki!
