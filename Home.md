@@ -1,1 +1,1 @@
-Welcome to the CONSTITUTION-OF-THE-REPUBLIC-OF-KOREA wiki!
+자료구조 팀은 대한민국 법률의 개정 정보와 전문을 수집하여, 마크다운Markdown 형태로 일괄 변환하였습니다. 그리고 이를 버전 관리 시스템 깃Git을 이용하여 개정 순으로 커밋commit하여 깃허브Github 상에 법률별 저장소Repository를 만들었습니다. 이 저장소를 이용하여 법률별 개정을 조항별로 비교하는 것은 물론, 개정 정보를 주소 형태로 가져와 다양하게 공유하거나 가공할 수 있습니다.
